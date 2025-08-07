@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: url(./space.png);
+    background-size: cover;
+}
+
+.orbita1 {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    border-right: 2px solid white;
+    border-radius: 50%;
+    animation: aylan 4s linear infinite;
+}
+
+
+.earth {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    position: absolute;
+    left: 553px;
+    top: 229px;
+}
+
+.yer {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    border-radius: 50%;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+}
+
+.quyosh {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+}
+
+.orbita2 {
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    border-right: 2px solid white;
+    border-radius: 50%;
+    animation: aylan 3s linear infinite;
+    left: -43px;
+    top: -41px;
+    display: flex;
+}
+
+.moon {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    border-radius: 50%;
+    position: absolute;
+    left: 143px;
+    top: 69px;
+}
+
+.orbita3{
+    position: absolute;
+    width: 1000px;
+    height: 1000px;
+    border-right: 2px solid white;
+    border-radius: 50%;
+    animation: aylan 4s linear infinite;
+}
+.mars{
+    width: 120px;
+    height: 120px;
+    display: flex;
+    border-radius: 50%;
+    position: absolute;
+    left: 944px;
+    top: 433px;
+}
+.orbita4{
+    position: absolute;
+    width: 1500px;
+    height: 1500px;
+    border-right: 2px solid white;
+    border-radius: 50%;
+    animation: aylan 4s linear infinite;
+}
+.yupiter{
+    width: 170px;
+    height: 170px;
+    display: flex;
+    border-radius: 50%;
+    position: absolute;
+    left: 1420px;
+    top: 680px;
+}
+@keyframes aylan {
+    to{
+        transform: rotate(360deg);
+    }
+}
+.orbita5{
+    position: absolute;
+    width: 2000px;
+    height: 2000px;
+    border-right: 2px solid white;
+    border-radius: 50%;
+    animation: aylan 4s linear infinite;
+}
+.saturn{
+    width: 170px;
+    height: 170px;
+    display: flex;
+    border-radius: 50%;
+    position: absolute;
+    left: 1820px;
+    top: 920px;
+}
+.orbita6{
+    position: absolute;
+    width: 2500px;
+    height: 2500px;
+    border-right: 2px solid white;
+    border-radius: 50%;
+    animation: aylan 4s linear infinite;
+}
+.uran{
+    width: 170px;
+    height: 170px;
+    display: flex;
+    border-radius: 50%;
+    position: absolute;
+    left: 2420px;
+    top: 1160px;
+}
+.orbita7{
+    position: absolute;
+    width: 3000px;
+    height: 3000px;
+    border-right: 2px solid white;
+    border-radius: 50%;
+    animation: aylan 4s linear infinite;
+}
+.mercuriy{
+    width: 200px;
+    height: 200px;
+    display: flex;
+    border-radius: 50%;
+    position: absolute;
+    left: 2910px;
+    top: 1400px;
+}
